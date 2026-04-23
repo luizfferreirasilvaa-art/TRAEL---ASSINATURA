@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#454747",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#5f302c",
+                    "tertiary-fixed": "#ffdad6",
+                    "on-secondary-container": "#616363",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9faf6",
+                    "primary-fixed-dim": "#9ed2ba",
+                    "surface-tint": "#376755",
+                    "on-primary-fixed": "#002116",
+                    "background": "#f9faf6",
+                    "on-tertiary-fixed-variant": "#6a3935",
+                    "inverse-on-surface": "#f0f1ee",
+                    "outline-variant": "#c0c9c3",
+                    "secondary-container": "#dfe0e0",
+                    "primary-container": "#124635",
+                    "inverse-surface": "#2e312f",
+                    "secondary": "#5d5f5f",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-background": "#191c1b",
+                    "surface-container": "#edeeeb",
+                    "outline": "#717974",
+                    "error-container": "#ffdad6",
+                    "primary": "#002f21",
+                    "surface-container-high": "#e7e9e5",
+                    "primary-fixed": "#b9eed6",
+                    "on-surface-variant": "#404944",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-container-low": "#f3f4f1",
+                    "on-tertiary-container": "#da9891",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f9faf6",
+                    "surface-container-highest": "#e2e3e0",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e2e3e0",
+                    "on-primary-fixed-variant": "#1d4f3e",
+                    "tertiary-fixed-dim": "#fbb5ae",
+                    "on-primary-container": "#81b39d",
+                    "tertiary": "#441b18",
+                    "surface-dim": "#d9dad7",
+                    "on-surface": "#191c1b",
+                    "on-tertiary-fixed": "#350f0d",
+                    "inverse-primary": "#9ed2ba",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-padding": "32px",
+                    "base": "8px",
+                    "component-gap": "16px",
+                    "gutter": "24px",
+                    "sidebar-width": "260px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Inter"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-xl": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #f9faf6;
+            margin: 0;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 bottom-0 z-50 flex flex-col w-[260px] h-screen border-r border-slate-200 bg-slate-50">
+<div class="p-container-padding flex flex-col gap-base">
+<div class="flex items-center gap-base">
+<span class="text-[#124635] text-xl font-black tracking-tighter">Trael</span>
+</div>
+<p class="font-body-sm text-slate-500">Digital Signature</p>
+</div>
+<nav class="flex-1 px-4 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-['Inter'] text-sm font-semibold tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Início
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-['Inter'] text-sm font-semibold tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+                Upload
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-['Inter'] text-sm font-semibold tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Configurações
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-['Inter'] text-sm font-semibold tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="draw">draw</span>
+                Assinatura
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 relative bg-slate-100 text-[#124635] font-['Inter'] text-sm font-semibold tracking-tight rounded-lg before:absolute before:left-0 before:top-0 before:bottom-0 before:w-1 before:bg-[#124635]" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                Auditoria
+            </a>
+</nav>
+<div class="p-6 border-t border-slate-200">
+<button class="w-full bg-primary-container text-on-primary-container py-3 px-4 rounded-lg font-label-caps flex items-center justify-center gap-2 active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                Novo Documento
+            </button>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-[260px] h-16 flex justify-between items-center px-8 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200">
+<div class="flex items-center gap-component-gap w-1/2">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg text-body-sm focus:ring-2 focus:ring-primary-container" placeholder="Pesquisar por CPF ou Protocolo..." type="text"/>
+</div>
+<h2 class="font-headline-md text-primary ml-4">PCP Signature Portal</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4">
+<button class="text-slate-600 hover:text-[#124635] transition-colors"><span class="material-symbols-outlined" data-icon="notifications">notifications</span></button>
+<button class="text-slate-600 hover:text-[#124635] transition-colors"><span class="material-symbols-outlined" data-icon="help_outline">help_outline</span></button>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="font-label-caps text-on-background">Audit Admin</p>
+<p class="text-[10px] text-outline uppercase font-bold">Acesso Externo</p>
+</div>
+<img alt="Avatar do Usuário" class="w-10 h-10 rounded-full border border-slate-200 object-cover" data-alt="close-up portrait of a professional male auditor in a neutral workspace with natural window lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5Ecy02hScVjVGKMDC1Mkkqos0YEA3DYVRQB2rk5bxuu3LbHp7Z-OfU4xWK-a6_D-3mmxTZVVMoYHFwqwZeTHEbeVZVn9UgY-vWWuey_1QrCNLGqT0CLyOMqDez-FFY30nmhpkQ-KHQakOmVc0yPnGJEwQ8Mx44jfuYX1JuQhP_31E6lvyCKpFwfPd_eRmhL3EpLrTkK2PBnWsZB3VeI2-vp5TwCCi6yYbvzXnQhM5N0vswthAiObT4mbolWFmaXZ-mLgssCL-eSjT"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pl-[260px] pt-16 min-h-screen">
+<div class="p-container-padding">
+<!-- Header Section -->
+<div class="mb-gutter">
+<h1 class="font-headline-xl text-primary mb-2">Painel de Auditoria</h1>
+<p class="font-body-md text-on-surface-variant">Rastreabilidade técnica e integridade documental para o planejamento de produção industrial.</p>
+</div>
+<!-- Dashboard Overview Bento Grid -->
+<div class="grid grid-cols-12 gap-component-gap mb-gutter">
+<!-- Search Card -->
+<div class="col-span-12 lg:col-span-8 bg-white p-container-padding rounded-xl border border-outline-variant shadow-sm flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<p class="font-label-caps text-primary mb-4">CONSULTA DE SIGNATÁRIOS</p>
+<h3 class="font-headline-md text-on-background mb-6">Localizar documentos por identificador fiscal</h3>
+<div class="flex gap-base max-w-xl">
+<input class="flex-1 bg-surface-container-low border border-outline-variant p-4 rounded-lg font-body-md focus:border-primary-container focus:ring-0" placeholder="Ex: 000.000.000-00" type="text"/>
+<button class="bg-primary-container text-on-primary-container px-8 rounded-lg font-label-caps hover:brightness-110 transition-all">FILTRAR</button>
+</div>
+</div>
+<div class="absolute -right-12 -bottom-12 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="col-span-12 lg:col-span-4 grid grid-rows-2 gap-component-gap">
+<div class="bg-primary-container text-on-primary-container p-6 rounded-xl flex items-center justify-between">
+<div>
+<p class="text-[11px] font-bold tracking-widest opacity-80 uppercase">Integridade Total</p>
+<h4 class="text-3xl font-black mt-1">99.9%</h4>
+</div>
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="security">security</span>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant flex items-center justify-between">
+<div>
+<p class="text-[11px] font-bold tracking-widest text-outline uppercase">Arquivos SHA-256</p>
+<h4 class="text-3xl font-black text-primary mt-1">1,402</h4>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim" data-icon="fingerprint">fingerprint</span>
+</div>
+</div>
+</div>
+<!-- History Table Section -->
+<div class="bg-white rounded-xl border border-outline-variant shadow-sm overflow-hidden">
+<div class="p-6 border-b border-outline-variant flex items-center justify-between bg-surface-container-lowest">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="assignment">assignment</span>
+<h3 class="font-headline-md text-primary">Histórico de Auditoria</h3>
+</div>
+<button class="flex items-center gap-2 font-label-caps text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="file_download">file_download</span>
+                        EXPORTAR RELATÓRIO
+                    </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50">
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant">DOCUMENTO</th>
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant">STATUS</th>
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant">SIGNATÁRIOS</th>
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant">DATA EMISSÃO</th>
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant">HASH SHA-256</th>
+<th class="px-6 py-4 font-label-caps text-outline border-b border-outline-variant text-right">AÇÕES</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<!-- Row 1 -->
+<tr class="hover:bg-slate-50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-error" data-icon="picture_as_pdf">picture_as_pdf</span>
+<div>
+<p class="font-body-md font-semibold text-on-background">OP_MAQUINAS_SETOR_04.pdf</p>
+<p class="text-[11px] text-outline">Prot: #2023-9821</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary-container text-xs font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                                        Finalizado
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex -space-x-2">
+<img class="w-7 h-7 rounded-full border-2 border-white object-cover" data-alt="professional male headshot with neutral background, sharp business attire, bright and clear studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1sRpPhf50YlxPREM4ZqJKtdKg7c394RJzYLDkKnR9rd4D8V-I3Va9W0tmqyKshpty3623JR15-5UOedmysmBtn2mbhSrVslhNOmYcojFcalTEIlnQeEjaTO1j_D2Jrj-ggvOHcfzaq6sMXA2OeALH0TMPq3OwU2asqaGkq3_UVQR76POzQv2tg9yoCha-SdJtZeUeosou7obofe2uCJ9tqUj6B7bNzKxUiRmh4L9ltx3KCGoIUuMayjg54xRqoxZIkRbiUhxlh1Xe"/>
+<img class="w-7 h-7 rounded-full border-2 border-white object-cover" data-alt="confident professional woman portrait in corporate environment with soft bokeh background and natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFs3H2m1_fPxuLxqzA1_0D497MvqCgecQ8mfuJgvr1Q7rUotOwi-qyAFwGam0PCMfHOru0gdk8j8cGiMmUzzB0nza15MG9C19WzDZO0PtekKRZSUE3eyecgjiekjJnYluqZNrHK24UpxoL0eO6q-XIdIztLbmLbVOXtZP8igREuxWecaV3pmHLxgPQczSoaepKDOeO7mORefQBc0FRrSMwCCaNZHjkFD_-G_vw8I2iCsI-Xn1po8ovYvq3NamTDspozZ0AfmRsV7ZE"/>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-[10px] font-bold">+1</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body-sm text-on-surface-variant">14 Out 2023, 09:12</td>
+<td class="px-6 py-5">
+<code class="text-[11px] font-mono bg-surface-container-low px-2 py-1 rounded text-outline">a3e8...f201</code>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:bg-primary-fixed p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-slate-50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-error" data-icon="picture_as_pdf">picture_as_pdf</span>
+<div>
+<p class="font-body-md font-semibold text-on-background">ORDEM_PRODUCAO_REF_99.pdf</p>
+<p class="text-[11px] text-outline">Prot: #2023-9825</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary-container text-xs font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                                        Finalizado
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex -space-x-2">
+<img class="w-7 h-7 rounded-full border-2 border-white object-cover" data-alt="professional woman executive portrait in bright office setting with morning sunlight and clean composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhE2tfUEfrq4aSyfi1aFM1ZWfFrcIelW86pkmLU4uBtFNw3tr7GKRYr6aiCVDyK2le1E2vnuJO8OhwFwR1LcUq9Kxoj7hD4yegFPNbpYKh3uZGzwukcNLtcdKLjRqdDAdFuGgcdCCsCl5-QLpCsMpnrUIaCLNSdnwURDxB9lZzIv7HmMLlrBPOrQAhusVD4s3Fl7cvHhy4_2bAAmPmjrSUeNW7kofSkFQIVSOzkWHcOOmMLZe5TOJx_oQ76Z7-PXcRrtVQVpjwrfsD"/>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-[10px] font-bold">JD</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body-sm text-on-surface-variant">13 Out 2023, 16:45</td>
+<td class="px-6 py-5">
+<code class="text-[11px] font-mono bg-surface-container-low px-2 py-1 rounded text-outline">98bc...d774</code>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:bg-primary-fixed p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-slate-50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-error" data-icon="picture_as_pdf">picture_as_pdf</span>
+<div>
+<p class="font-body-md font-semibold text-on-background">RELATORIO_QUALIDADE_V1.pdf</p>
+<p class="text-[11px] text-outline">Prot: #2023-9830</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary-container text-xs font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                                        Finalizado
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex -space-x-2">
+<img class="w-7 h-7 rounded-full border-2 border-white object-cover" data-alt="male corporate leader portrait in modern office setting with professional lighting and confident expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT0RL8zB1qeWepOYtcjnGDcbPybQ_tylc4qq-UKgULhXmQyFa85fJmFzl8ZTmjNk7w48p7rT-doVKuh8TqPlAzpq3o1R7Y23mggosGIeT7lpu0AuRbgHsXNEtdqxyDbK9QpjqnkMLLPvkvY4FeBhmdQ-v4J_OM_Ib9ldqHjXxwvp4888OgdP-KdQtetrOU0x8ruW3m8sCfPks_2WOEZeEqA0DPnyQYiq4RVAR7QJ3MfyWMiRUVC-_MMbeEn4QcdI7ZOrZQb4OHcxTT"/>
+<img class="w-7 h-7 rounded-full border-2 border-white object-cover" data-alt="medical professional headshot in clean hospital hallway with soft overhead lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzZrvAHQ5_7RGHWwbDx0JpHSPCcYIb-jGD6bgcK5cPKhbBr_hIxkoYXKnlPUdaH5KI8Jv3A_4ziNnxqHrVKz2TdzPyz_YmM9ANEXl5v0S8BrDZ78UwsMcXdvRcR9kgHxRqPWtmv9dymI9PhyqTAvCppAvbHvsBUo3F7wrvf11BxzDF9uBX2EG8nYbbvWfk9pHBREaLrRIre8V0wfV6fSrPah-JeWOf0vqic18bLDlLHg9g4QHIVjUD7r2iUqnU2SO3E_7W02yBQRW0"/>
+</div>
+</td>
+<td class="px-6 py-5 font-body-sm text-on-surface-variant">13 Out 2023, 11:20</td>
+<td class="px-6 py-5">
+<code class="text-[11px] font-mono bg-surface-container-low px-2 py-1 rounded text-outline">e551...bb90</code>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:bg-primary-fixed p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-6 py-4 flex items-center justify-between bg-slate-50 border-t border-outline-variant">
+<p class="text-body-sm text-outline">Mostrando 1-10 de 1,402 entradas</p>
+<div class="flex gap-2">
+<button class="p-2 rounded border border-outline-variant bg-white text-outline hover:text-primary"><span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span></button>
+<button class="px-3 py-1 rounded border border-primary-container bg-primary-container text-on-primary-container text-sm font-bold">1</button>
+<button class="px-3 py-1 rounded border border-outline-variant bg-white text-outline hover:text-primary text-sm font-bold">2</button>
+<button class="px-3 py-1 rounded border border-outline-variant bg-white text-outline hover:text-primary text-sm font-bold">3</button>
+<button class="p-2 rounded border border-outline-variant bg-white text-outline hover:text-primary"><span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+</div>
+</div>
+<!-- Verification Footer Widget -->
+<div class="mt-gutter grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-high p-8 rounded-xl flex items-center gap-6">
+<div class="bg-white p-4 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="verified">verified</span>
+</div>
+<div>
+<h4 class="font-headline-md text-primary">Autenticidade Garantida</h4>
+<p class="font-body-sm text-on-surface-variant mt-1">Todos os documentos possuem carimbo de tempo ICP-Brasil e hash SHA-256 inviolável para máxima segurança jurídica.</p>
+</div>
+</div>
+<div class="bg-primary-fixed p-8 rounded-xl flex items-center gap-6">
+<div class="bg-white p-4 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="api">api</span>
+</div>
+<div>
+<h4 class="font-headline-md text-primary-container">API de Verificação</h4>
+<p class="font-body-sm text-on-primary-fixed-variant mt-1">Integre seu ERP diretamente ao portal de auditoria via nossa API RESTful para automação de conformidade industrial.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button Contextual (Audit Context) -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary-container text-on-primary-container rounded-full shadow-xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined" data-icon="print">print</span>
+</button>
+</body></html>

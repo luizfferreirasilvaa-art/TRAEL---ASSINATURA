@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#454747",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#5f302c",
+                        "tertiary-fixed": "#ffdad6",
+                        "on-secondary-container": "#616363",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "primary-fixed-dim": "#9ed2ba",
+                        "surface-tint": "#376755",
+                        "on-primary-fixed": "#002116",
+                        "background": "#f9faf6",
+                        "on-tertiary-fixed-variant": "#6a3935",
+                        "inverse-on-surface": "#f0f1ee",
+                        "outline-variant": "#c0c9c3",
+                        "secondary-container": "#dfe0e0",
+                        "primary-container": "#124635",
+                        "inverse-surface": "#2e312f",
+                        "secondary": "#5d5f5f",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-background": "#191c1b",
+                        "surface-container": "#edeeeb",
+                        "outline": "#717974",
+                        "error-container": "#ffdad6",
+                        "primary": "#002f21",
+                        "surface-container-high": "#e7e9e5",
+                        "primary-fixed": "#b9eed6",
+                        "on-surface-variant": "#404944",
+                        "secondary-fixed": "#e2e2e2",
+                        "surface-container-low": "#f3f4f1",
+                        "on-tertiary-container": "#da9891",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f9faf6",
+                        "surface-container-highest": "#e2e3e0",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e2e3e0",
+                        "on-primary-fixed-variant": "#1d4f3e",
+                        "tertiary-fixed-dim": "#fbb5ae",
+                        "on-primary-container": "#81b39d",
+                        "tertiary": "#441b18",
+                        "surface-dim": "#d9dad7",
+                        "on-surface": "#191c1b",
+                        "on-tertiary-fixed": "#350f0d",
+                        "inverse-primary": "#9ed2ba",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-padding": "32px",
+                        "base": "8px",
+                        "component-gap": "16px",
+                        "gutter": "24px",
+                        "sidebar-width": "260px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-xl": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9faf6;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface">
+<!-- SideNavBar (from JSON) -->
+<aside class="fixed left-0 top-0 bottom-0 z-50 flex flex-col w-[260px] h-screen border-r border-slate-200 bg-slate-50">
+<div class="p-container-padding flex flex-col gap-base">
+<div class="flex items-center gap-base mb-component-gap">
+<div class="w-10 h-10 bg-primary-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="draw">draw</span>
+</div>
+<div>
+<h1 class="text-[#124635] text-xl font-black tracking-tighter">Trael</h1>
+<p class="font-body-sm text-body-sm text-slate-500">Digital Signature</p>
+</div>
+</div>
+<button class="bg-primary-container text-on-primary-container font-body-sm text-body-sm py-3 px-4 rounded flex items-center justify-center gap-2 mb-gutter active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+                Novo Documento
+            </button>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 font-body-sm text-body-sm text-slate-500 hover:bg-slate-100 transition-colors duration-200 rounded" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                    Início
+                </a>
+<a class="relative bg-slate-100 text-[#124635] font-semibold flex items-center gap-3 px-4 py-3 font-body-sm text-body-sm before:absolute before:left-0 before:top-0 before:bottom-0 before:w-1 before:bg-[#124635] transition-colors duration-200 rounded" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+                    Upload
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 font-body-sm text-body-sm text-slate-500 hover:bg-slate-100 transition-colors duration-200 rounded" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Configurações
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 font-body-sm text-body-sm text-slate-500 hover:bg-slate-100 transition-colors duration-200 rounded" href="#">
+<span class="material-symbols-outlined" data-icon="draw">draw</span>
+                    Assinatura
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 font-body-sm text-body-sm text-slate-500 hover:bg-slate-100 transition-colors duration-200 rounded" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                    Auditoria
+                </a>
+</nav>
+</div>
+</aside>
+<!-- TopNavBar (from JSON) -->
+<header class="fixed top-0 right-0 left-[260px] h-16 flex justify-between items-center px-8 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200">
+<div class="flex items-center gap-4 bg-surface-container-low px-4 py-2 rounded-full w-96 border border-outline-variant/30">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-sm font-body-sm w-full outline-none" placeholder="PCP Signature Portal - Buscar documentos..." type="text"/>
+</div>
+<div class="flex items-center gap-gutter">
+<div class="flex items-center gap-component-gap">
+<button class="text-slate-600 hover:text-[#124635] transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-slate-600 hover:text-[#124635] transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-gutter border-l border-slate-200">
+<div class="text-right">
+<p class="font-body-sm text-body-sm font-semibold text-primary">Gerente PCP</p>
+<p class="font-body-sm text-[12px] text-slate-500">Unidade Industrial</p>
+</div>
+<img alt="Avatar do Usuário" class="w-10 h-10 rounded-full object-cover border-2 border-primary-fixed" data-alt="Professional portrait of a male production manager in a clean industrial office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKCkpdZbbokQB2zJJmqqJjh_oC7vQvSx4BZVlf2JGkIExhKnfVYlWgeYEpCUq81MLX0J0Tqm2ht3VOefV6GQp7YHbvOzJljD1wUefJCp3BShXwwBDayDZKGnGfNnJ1lfJKnKLRULcCLD2mjGIil8XQHrquv5WSzfF7IsX1OCFkP7YyEKkdeOpC_cJlyOl9V7OCr9NhmtztLTg32VH9616oM0m9_q9IoxJJ9YNd4bL3dsw-aatulVq2l3VyVEKgt01dwmUoE62RsaiL"/>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="ml-[260px] mt-16 p-container-padding">
+<div class="max-w-6xl mx-auto">
+<header class="mb-gutter">
+<h2 class="font-headline-xl text-headline-xl text-primary">Upload &amp; Signatários</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Prepare e configure os fluxos de assinatura para novos documentos industriais.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Upload & Options -->
+<div class="lg:col-span-4 space-y-gutter">
+<!-- Drag and Drop Widget -->
+<section class="bg-white rounded-xl border border-outline-variant p-gutter">
+<h3 class="font-headline-md text-headline-md text-primary mb-component-gap">Documento</h3>
+<div class="border-2 border-dashed border-outline-variant hover:border-[#124635] transition-all duration-300 rounded-xl p-8 flex flex-col items-center justify-center text-center group cursor-pointer bg-surface-container-lowest">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center mb-component-gap group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="upload_file">upload_file</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">Clique ou arraste PDFs</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Suporte para arquivos de até 25MB</p>
+</div>
+</section>
+<!-- Sending Options -->
+<section class="bg-white rounded-xl border border-outline-variant p-gutter">
+<h3 class="font-headline-md text-headline-md text-primary mb-component-gap">Envio e Notificações</h3>
+<div class="space-y-base">
+<label class="flex items-center p-3 border border-outline-variant rounded hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input checked="" class="w-5 h-5 text-primary border-outline rounded focus:ring-primary" type="checkbox"/>
+<div class="ml-3">
+<p class="font-body-sm text-body-sm font-semibold text-primary">E-mail</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Notificar via link seguro por e-mail</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-on-surface-variant group-hover:text-primary" data-icon="mail">mail</span>
+</label>
+<label class="flex items-center p-3 border border-outline-variant rounded hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline rounded focus:ring-primary" type="checkbox"/>
+<div class="ml-3">
+<p class="font-body-sm text-body-sm font-semibold text-primary">WhatsApp</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Enviar via API oficial do WhatsApp</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-on-surface-variant group-hover:text-primary" data-icon="chat">chat</span>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Signatories -->
+<div class="lg:col-span-8">
+<section class="bg-white rounded-xl border border-outline-variant p-gutter shadow-sm">
+<div class="flex items-center justify-between mb-gutter">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Signatários</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Defina quem assina e a ordem do fluxo</p>
+</div>
+<div class="flex items-center gap-base p-1 bg-surface-container rounded-lg border border-outline-variant/30">
+<span class="font-label-caps text-label-caps px-2 py-1 text-on-surface-variant">Fluxo Sequencial</span>
+<button class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+</button>
+</div>
+</div>
+<!-- Signatory List -->
+<div class="space-y-component-gap">
+<!-- Signatory Item 1 -->
+<div class="p-gutter border border-outline-variant rounded-xl bg-surface-container-lowest relative group">
+<div class="absolute -left-3 top-1/2 -translate-y-1/2 w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white font-bold text-sm shadow-md">1</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-component-gap">
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">NOME COMPLETO</label>
+<input class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" type="text" value="Ricardo Santos Oliveira"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">CPF</label>
+<input class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" placeholder="000.000.000-00" type="text" value="452.981.233-11"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">E-MAIL / WHATSAPP</label>
+<input class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" type="text" value="ricardo.oliveira@empresa.com.br"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">PAPEL</label>
+<select class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1 cursor-pointer">
+<option>Assinar</option>
+<option>Testemunha</option>
+<option selected="">Contratante</option>
+<option>Contratada</option>
+</select>
+</div>
+</div>
+<button class="absolute top-2 right-2 text-error opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+<!-- Signatory Item 2 (New/Empty State) -->
+<div class="p-gutter border border-outline-variant rounded-xl bg-surface-container-lowest relative group">
+<div class="absolute -left-3 top-1/2 -translate-y-1/2 w-8 h-8 bg-outline rounded-full flex items-center justify-center text-white font-bold text-sm">2</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-component-gap">
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">NOME COMPLETO</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" placeholder="Digite o nome..." type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">CPF</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" placeholder="000.000.000-00" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">E-MAIL / WHATSAPP</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1" placeholder="E-mail ou Telefone" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">PAPEL</label>
+<select class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 text-body-sm font-body-sm p-1 cursor-pointer">
+<option>Assinar</option>
+<option>Testemunha</option>
+<option>Contratante</option>
+<option selected="">Contratada</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-gutter flex flex-col md:flex-row items-center justify-between gap-gutter pt-gutter border-t border-outline-variant/30">
+<button class="flex items-center gap-2 text-primary font-semibold hover:bg-primary-fixed px-4 py-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+<span class="font-body-sm text-body-sm">Adicionar mais um signatário</span>
+</button>
+<div class="flex gap-component-gap w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2 border border-outline text-secondary font-semibold rounded hover:bg-surface-container-high transition-colors font-body-sm text-body-sm">
+                                    Salvar Rascunho
+                                </button>
+<button class="flex-1 md:flex-none px-8 py-2 bg-primary-container text-on-primary-container font-bold rounded shadow-lg hover:shadow-xl active:scale-95 transition-all font-body-sm text-body-sm">
+                                    Enviar para Assinatura
+                                </button>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Visual Hint: Document Status -->
+<div class="mt-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white p-4 rounded-xl border border-outline-variant flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed-dim/20 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">TOTAL DE DOCUMENTOS</p>
+<p class="font-headline-md text-headline-md text-primary">128</p>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border border-outline-variant flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed-dim/20 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">AGUARDANDO ASSINATURA</p>
+<p class="font-headline-md text-headline-md text-primary">12</p>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border border-outline-variant flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-tint/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">FINALIZADOS HOJE</p>
+<p class="font-headline-md text-headline-md text-primary">45</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#454747",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#5f302c",
+                        "tertiary-fixed": "#ffdad6",
+                        "on-secondary-container": "#616363",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "primary-fixed-dim": "#9ed2ba",
+                        "surface-tint": "#376755",
+                        "on-primary-fixed": "#002116",
+                        "background": "#f9faf6",
+                        "on-tertiary-fixed-variant": "#6a3935",
+                        "inverse-on-surface": "#f0f1ee",
+                        "outline-variant": "#c0c9c3",
+                        "secondary-container": "#dfe0e0",
+                        "primary-container": "#124635",
+                        "inverse-surface": "#2e312f",
+                        "secondary": "#5d5f5f",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-background": "#191c1b",
+                        "surface-container": "#edeeeb",
+                        "outline": "#717974",
+                        "error-container": "#ffdad6",
+                        "primary": "#002f21",
+                        "surface-container-high": "#e7e9e5",
+                        "primary-fixed": "#b9eed6",
+                        "on-surface-variant": "#404944",
+                        "secondary-fixed": "#e2e2e2",
+                        "surface-container-low": "#f3f4f1",
+                        "on-tertiary-container": "#da9891",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f9faf6",
+                        "surface-container-highest": "#e2e3e0",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e2e3e0",
+                        "on-primary-fixed-variant": "#1d4f3e",
+                        "tertiary-fixed-dim": "#fbb5ae",
+                        "on-primary-container": "#81b39d",
+                        "tertiary": "#441b18",
+                        "surface-dim": "#d9dad7",
+                        "on-surface": "#191c1b",
+                        "on-tertiary-fixed": "#350f0d",
+                        "inverse-primary": "#9ed2ba",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-padding": "32px",
+                        "base": "8px",
+                        "component-gap": "16px",
+                        "gutter": "24px",
+                        "sidebar-width": "260px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-xl": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9faf6;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 bottom-0 z-50 flex flex-col w-[260px] bg-slate-50 border-r border-slate-200">
+<div class="p-6">
+<div class="flex items-center gap-3 mb-8">
+<div class="bg-[#124635] w-8 h-8 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg" data-icon="draw">draw</span>
+</div>
+<div>
+<h1 class="text-[#124635] text-xl font-black tracking-tighter">Trael</h1>
+<p class="text-slate-500 font-body-sm text-[10px] uppercase tracking-widest">Digital Signature</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-body-sm font-semibold tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                    Início
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-body-sm font-semibold tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+                    Upload
+                </a>
+<a class="relative flex items-center gap-3 px-3 py-2 bg-slate-100 text-[#124635] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-1 before:bg-[#124635] font-body-sm font-semibold tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Configurações
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-body-sm font-semibold tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="draw">draw</span>
+                    Assinatura
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-slate-100 transition-colors duration-200 font-body-sm font-semibold tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                    Auditoria
+                </a>
+</nav>
+</div>
+<div class="mt-auto p-6">
+<button class="w-full bg-[#124635] text-white py-3 rounded-lg font-body-sm font-semibold hover:opacity-90 active:scale-95 transition-all">
+                Novo Documento
+            </button>
+</div>
+</aside>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 right-0 left-[260px] h-16 bg-white/80 backdrop-blur-md flex justify-between items-center px-8 z-40 border-b border-slate-200">
+<div class="flex items-center gap-4">
+<span class="text-[#124635] font-headline-md">PCP Signature Portal</span>
+<div class="h-4 w-[1px] bg-slate-300"></div>
+<span class="text-slate-500 font-body-sm">Configurações de Documento</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-slate-600">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#124635]" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#124635]" data-icon="help_outline">help_outline</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-on-background font-body-sm font-semibold leading-none">Operador PCP</p>
+<p class="text-slate-500 text-[10px]">Unidade Industrial 01</p>
+</div>
+<img alt="Avatar do Usuário" class="w-10 h-10 rounded-full border-2 border-slate-100" data-alt="portrait of a professional male engineer in a clean industrial setting with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKhqQkkOjkwc3K61idpnuX5gjjHFJuzBJaIr9ZrIxKqKncF9suZlA0gfwXc3JHkCqO7Hk0AdJEank2060jWwO_k4rxibX3mJAQ8_Vqf_AoHQeuv8EtBdrQ4FWK7PH68S2tkSYV7fRPV_edVio4MkK3CPXLgjkQhUhnw3pD-JXgUVC2XV9OlNynpfobUiIDUnLO8mjJ_1mSL6rYfNumMSOnvrz5ziZL5cWXK-fbfBEOIk0wyGB-wZBbYFX0_yPHBq5nF9omMKOqvCX_"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-[260px] pt-16 min-h-screen">
+<div class="p-container-padding max-w-6xl mx-auto">
+<!-- Page Header Section -->
+<div class="mb-gutter flex justify-between items-end">
+<div>
+<h2 class="font-headline-xl text-[#002f21]">Personalização do Envio</h2>
+<p class="text-on-surface-variant font-body-md">Configure como os signatários receberão este documento para coleta de assinaturas.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-6 py-2 border border-outline text-on-surface font-body-sm font-semibold rounded hover:bg-surface-container-low transition-colors">
+                        Descartar
+                    </button>
+<button class="px-6 py-2 bg-[#124635] text-white font-body-sm font-semibold rounded hover:opacity-90 transition-opacity">
+                        Salvar Configurações
+                    </button>
+</div>
+</div>
+<!-- Settings Grid -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Email Customization Card -->
+<div class="col-span-8 bg-white border border-slate-200 p-8 rounded-lg">
+<h3 class="font-headline-md text-[#124635] mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+                        Mensagem de E-mail
+                    </h3>
+<div class="space-y-component-gap">
+<div>
+<label class="block font-label-caps text-on-surface-variant mb-2">ASSUNTO DO E-MAIL</label>
+<input class="w-full border-slate-200 focus:border-[#124635] focus:ring-0 rounded-lg font-body-md py-3 px-4" type="text" value="Assinatura Necessária: Ordem de Produção #44092-A"/>
+</div>
+<div>
+<label class="block font-label-caps text-on-surface-variant mb-2">CORPO DA MENSAGEM</label>
+<div class="border border-slate-200 rounded-lg overflow-hidden">
+<div class="bg-slate-50 border-b border-slate-200 p-2 flex gap-4">
+<button class="p-1 hover:bg-slate-200 rounded"><span class="material-symbols-outlined text-sm" data-icon="format_bold">format_bold</span></button>
+<button class="p-1 hover:bg-slate-200 rounded"><span class="material-symbols-outlined text-sm" data-icon="format_italic">format_italic</span></button>
+<button class="p-1 hover:bg-slate-200 rounded"><span class="material-symbols-outlined text-sm" data-icon="format_list_bulleted">format_list_bulleted</span></button>
+<button class="p-1 hover:bg-slate-200 rounded"><span class="material-symbols-outlined text-sm" data-icon="link">link</span></button>
+</div>
+<textarea class="w-full border-none focus:ring-0 font-body-md p-4" rows="8">Olá,
+
+Este documento requer sua assinatura eletrônica imediata para a liberação da linha de produção PCP-01.
+
+Favor revisar os termos técnicos e anexos antes de prosseguir com a firma digital.
+
+Atenciosamente,
+Departamento de Planejamento e Controle de Produção.</textarea>
+</div>
+</div>
+</div>
+</div>
+<!-- Control Panel (Reminders & Expiration) -->
+<div class="col-span-4 space-y-gutter">
+<!-- Automatic Reminders -->
+<div class="bg-white border border-slate-200 p-6 rounded-lg">
+<h3 class="font-headline-md text-[#124635] mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="alarm">alarm</span>
+                            Lembretes
+                        </h3>
+<p class="text-on-surface-variant font-body-sm mb-4">Envio automático para pendentes.</p>
+<div class="flex items-center justify-between p-4 bg-slate-50 rounded-lg border border-slate-100">
+<span class="font-body-md font-semibold">Ativar Lembretes</span>
+<div class="w-12 h-6 bg-[#124635] rounded-full relative cursor-pointer">
+<div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="mt-4">
+<label class="block font-label-caps text-on-surface-variant mb-2">FREQUÊNCIA</label>
+<select class="w-full border-slate-200 focus:border-[#124635] focus:ring-0 rounded-lg font-body-md">
+<option>A cada 3 dias</option>
+<option>Diariamente</option>
+<option>Semanalmente</option>
+</select>
+</div>
+</div>
+<!-- Expiration Calendar -->
+<div class="bg-white border border-slate-200 p-6 rounded-lg">
+<h3 class="font-headline-md text-[#124635] mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+                            Expiração
+                        </h3>
+<div class="relative">
+<label class="block font-label-caps text-on-surface-variant mb-2">DATA LIMITE</label>
+<input class="w-full border-slate-200 focus:border-[#124635] focus:ring-0 rounded-lg font-body-md" type="date" value="2023-12-31"/>
+</div>
+<p class="text-error text-[12px] mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+                            O link será invalidado após esta data.
+                        </p>
+</div>
+</div>
+<!-- Observers Section -->
+<div class="col-span-12 bg-white border border-slate-200 p-8 rounded-lg">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline-md text-[#124635] flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+                                Lista de Observadores
+                            </h3>
+<p class="text-on-surface-variant font-body-sm">Pessoas que receberão uma cópia do documento finalizado, sem necessidade de assinar.</p>
+</div>
+<button class="flex items-center gap-2 text-[#124635] font-body-sm font-bold border border-[#124635] px-4 py-2 rounded hover:bg-slate-50">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+                            Adicionar Observador
+                        </button>
+</div>
+<div class="grid grid-cols-3 gap-component-gap">
+<!-- Observer Item -->
+<div class="flex items-center justify-between p-3 border border-slate-100 bg-slate-50 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600 text-xs">JR</div>
+<div>
+<p class="font-body-sm font-semibold">Jorge Renato</p>
+<p class="text-slate-500 text-[11px]">jorge.p@trael.ind.br</p>
+</div>
+</div>
+<button class="text-slate-400 hover:text-error"><span class="material-symbols-outlined text-lg" data-icon="close">close</span></button>
+</div>
+<!-- Observer Item -->
+<div class="flex items-center justify-between p-3 border border-slate-100 bg-slate-50 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600 text-xs">AM</div>
+<div>
+<p class="font-body-sm font-semibold">Ana Maria</p>
+<p class="text-slate-500 text-[11px]">ana.m@trael.ind.br</p>
+</div>
+</div>
+<button class="text-slate-400 hover:text-error"><span class="material-symbols-outlined text-lg" data-icon="close">close</span></button>
+</div>
+<!-- Empty State Slot -->
+<div class="flex items-center justify-center p-3 border border-dashed border-slate-300 bg-transparent rounded-lg text-slate-400">
+<span class="font-body-sm italic">Clique para adicionar...</span>
+</div>
+</div>
+</div>
+<!-- Preview Area (Glassmorphism concept) -->
+<div class="col-span-12 relative overflow-hidden h-[200px] rounded-lg bg-[#124635]/5 border border-[#124635]/10 flex items-center justify-center">
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#124635 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-[#124635] mb-2" data-icon="visibility">visibility</span>
+<h4 class="font-headline-md text-[#124635]">Visualizar Fluxo de Autenticação</h4>
+<p class="text-on-surface-variant font-body-sm">Veja como o destinatário visualizará as etapas de assinatura.</p>
+<button class="mt-4 px-8 py-2 bg-white text-[#124635] font-bold rounded-full shadow-sm hover:shadow-md transition-shadow">Iniciar Simulação</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assinatura de Documento | Trael</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#454747",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#5f302c",
+                      "tertiary-fixed": "#ffdad6",
+                      "on-secondary-container": "#616363",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#f9faf6",
+                      "primary-fixed-dim": "#9ed2ba",
+                      "surface-tint": "#376755",
+                      "on-primary-fixed": "#002116",
+                      "background": "#f9faf6",
+                      "on-tertiary-fixed-variant": "#6a3935",
+                      "inverse-on-surface": "#f0f1ee",
+                      "outline-variant": "#c0c9c3",
+                      "secondary-container": "#dfe0e0",
+                      "primary-container": "#124635",
+                      "inverse-surface": "#2e312f",
+                      "secondary": "#5d5f5f",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-background": "#191c1b",
+                      "surface-container": "#edeeeb",
+                      "outline": "#717974",
+                      "error-container": "#ffdad6",
+                      "primary": "#002f21",
+                      "surface-container-high": "#e7e9e5",
+                      "primary-fixed": "#b9eed6",
+                      "on-surface-variant": "#404944",
+                      "secondary-fixed": "#e2e2e2",
+                      "surface-container-low": "#f3f4f1",
+                      "on-tertiary-container": "#da9891",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-secondary": "#ffffff",
+                      "surface": "#f9faf6",
+                      "surface-container-highest": "#e2e3e0",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e2e3e0",
+                      "on-primary-fixed-variant": "#1d4f3e",
+                      "tertiary-fixed-dim": "#fbb5ae",
+                      "on-primary-container": "#81b39d",
+                      "tertiary": "#441b18",
+                      "surface-dim": "#d9dad7",
+                      "on-surface": "#191c1b",
+                      "on-tertiary-fixed": "#350f0d",
+                      "inverse-primary": "#9ed2ba",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-padding": "32px",
+                      "base": "8px",
+                      "component-gap": "16px",
+                      "gutter": "24px",
+                      "sidebar-width": "260px"
+              },
+              "fontFamily": {
+                      "body-sm": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-xl": ["Inter"]
+              },
+              "fontSize": {
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "headline-xl": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pdf-canvas {
+            background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.02) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-hidden h-screen flex flex-col">
+<!-- TopNavBar (Transactional View - Brand Only) -->
+<header class="fixed top-0 right-0 left-0 h-16 flex justify-between items-center px-container-padding z-40 bg-white/80 backdrop-blur-md border-b border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="text-primary text-xl font-black tracking-tighter">Trael</span>
+<div class="h-4 w-[1px] bg-outline-variant mx-2"></div>
+<span class="font-body-sm text-on-surface-variant font-semibold">PCP Signature Portal</span>
+</div>
+<div class="flex items-center gap-component-gap">
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span class="font-label-caps text-on-surface">AMBIENTE SEGURO</span>
+</div>
+</div>
+</header>
+<main class="flex-1 mt-16 flex flex-col md:flex-row overflow-hidden">
+<!-- Document Viewer Section (75%) -->
+<section class="flex-1 bg-surface-container-low flex flex-col relative overflow-hidden">
+<!-- Toolbar -->
+<div class="h-12 bg-white border-b border-outline-variant flex items-center justify-between px-gutter">
+<div class="flex items-center gap-4">
+<span class="font-body-sm font-semibold text-on-surface">Contrato_Prestacao_Servicos_v2.pdf</span>
+<span class="text-on-surface-variant font-body-sm">Página 1 de 12</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-1 hover:bg-surface-container transition-colors rounded">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="zoom_out">zoom_out</span>
+</button>
+<span class="font-label-caps text-on-surface-variant w-10 text-center">100%</span>
+<button class="p-1 hover:bg-surface-container transition-colors rounded">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="zoom_in">zoom_in</span>
+</button>
+<div class="w-[1px] h-4 bg-outline-variant mx-1"></div>
+<button class="p-1 hover:bg-surface-container transition-colors rounded">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="print">print</span>
+</button>
+<button class="p-1 hover:bg-surface-container transition-colors rounded">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="download">download</span>
+</button>
+</div>
+</div>
+<!-- PDF Canvas -->
+<div class="flex-1 overflow-auto p-gutter flex justify-center pdf-canvas">
+<div class="w-full max-w-4xl bg-white shadow-sm border border-outline-variant min-h-[1200px] p-16 relative">
+<div class="flex justify-between items-start mb-12">
+<div class="w-24 h-24 bg-surface-container-highest rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl" data-icon="corporate_fare">corporate_fare</span>
+</div>
+<div class="text-right">
+<h2 class="font-headline-md text-on-surface">CONTRATO DE SERVIÇOS</h2>
+<p class="font-body-sm text-on-surface-variant">Protocolo: #TRL-2024-9982</p>
+</div>
+</div>
+<div class="space-y-6 text-on-surface">
+<div class="h-4 bg-surface-container-low w-3/4 rounded"></div>
+<div class="h-4 bg-surface-container-low w-full rounded"></div>
+<div class="h-4 bg-surface-container-low w-5/6 rounded"></div>
+<div class="h-4 bg-surface-container-low w-full rounded"></div>
+<div class="h-4 bg-surface-container-low w-2/3 rounded"></div>
+<div class="pt-8 grid grid-cols-2 gap-gutter">
+<div class="space-y-4">
+<div class="h-32 bg-surface-container-lowest border border-dashed border-outline rounded flex items-center justify-center">
+<span class="font-label-caps text-outline">ASSINATURA CONTRATANTE</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="h-32 bg-surface-container-lowest border border-dashed border-primary rounded flex flex-col items-center justify-center gap-2 bg-primary/5">
+<span class="material-symbols-outlined text-primary" data-icon="edit_square">edit_square</span>
+<span class="font-label-caps text-primary">ASSINE AQUI</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Watermark -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center opacity-5 rotate-[-45deg] select-none">
+<span class="text-[120px] font-black tracking-tighter">TRAEL DIGITAL</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Sidebar Panel (Authentication & Info) -->
+<aside class="w-full md:w-[400px] bg-white border-l border-outline-variant flex flex-col">
+<div class="p-gutter border-b border-outline-variant">
+<h1 class="font-headline-md text-on-surface">Confirmar Identidade</h1>
+<p class="font-body-sm text-on-surface-variant mt-1">Por favor, confirme seus dados para prosseguir com a assinatura digital.</p>
+</div>
+<div class="flex-1 overflow-y-auto p-gutter space-y-gutter">
+<!-- Step 1: Identity -->
+<div class="space-y-component-gap">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center font-label-caps">1</span>
+<h3 class="font-body-md font-semibold text-on-surface">Dados do Signatário</h3>
+</div>
+<div class="space-y-4">
+<div>
+<label class="block font-label-caps text-on-surface mb-2">NOME COMPLETO</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-body-sm" readonly="" type="text" value="Ricardo Oliveira Santos"/>
+</div>
+<div>
+<label class="block font-label-caps text-on-surface mb-2">CPF</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-body-sm" placeholder="000.000.000-00" type="text"/>
+</div>
+</div>
+</div>
+<!-- Step 2: Authentication -->
+<div class="space-y-component-gap pt-gutter border-t border-outline-variant">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-caps">2</span>
+<h3 class="font-body-md font-semibold text-on-surface">Autenticação</h3>
+</div>
+<p class="font-body-sm text-on-surface-variant">Escolha onde deseja receber seu token de segurança de 6 dígitos:</p>
+<div class="grid grid-cols-2 gap-component-gap">
+<button class="flex flex-col items-center gap-2 p-4 border-2 border-primary bg-primary/5 rounded-xl transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+<span class="font-label-caps text-primary">E-MAIL</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-4 border border-outline-variant hover:bg-surface-container transition-all rounded-xl">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chat">chat</span>
+<span class="font-label-caps text-on-surface-variant">WHATSAPP</span>
+</button>
+</div>
+<div class="mt-4">
+<label class="block font-label-caps text-on-surface mb-2">DIGITE O TOKEN</label>
+<div class="flex gap-2">
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+<input class="w-full h-12 text-center border-outline-variant rounded-lg focus:ring-primary focus:border-primary font-headline-md" maxlength="1" type="text"/>
+</div>
+<button class="mt-2 text-primary font-label-caps hover:underline">Reenviar código</button>
+</div>
+</div>
+<!-- Action -->
+<div class="pt-gutter">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-headline-md hover:bg-primary-container transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="draw">draw</span>
+                        Finalizar Assinatura
+                    </button>
+<p class="text-center font-label-caps text-on-surface-variant mt-4 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="verified_user">verified_user</span>
+                        Assinatura com validade jurídica
+                    </p>
+</div>
+</div>
+</aside>
+</main>
+<!-- Success Modal (Hidden by Default, logic layer concept) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm pointer-events-none opacity-0">
+<!-- Placeholder for Success State -->
+<div class="bg-white rounded-full p-12 max-w-md w-full shadow-headline-xl text-center">
+<div class="w-20 h-20 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="check_circle" data-weight="fill">check_circle</span>
+</div>
+<h2 class="font-headline-xl text-on-surface mb-2">Sucesso!</h2>
+<p class="font-body-md text-on-surface-variant mb-8">Sua assinatura foi processada com sucesso. O documento finalizado será enviado para o e-mail <strong>ri***@empresa.com.br</strong> em instantes.</p>
+<button class="w-full border border-outline-variant py-3 rounded-lg font-body-md hover:bg-surface-container transition-colors">Fechar Janela</button>
+</div>
+</div>
+<!-- Security Badge Footer -->
+<footer class="h-10 bg-white border-t border-outline-variant flex items-center justify-center px-container-padding z-40 shrink-0">
+<div class="flex items-center gap-4 grayscale opacity-60">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="gpp_good">gpp_good</span>
+<span class="font-label-caps">SSL Encrypted</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="policy">policy</span>
+<span class="font-label-caps">LGPD Compliant</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="fingerprint">fingerprint</span>
+<span class="font-label-caps">Biometric Validation</span>
+</div>
+</div>
+</footer>
+</body></html>
